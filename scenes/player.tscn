@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b074lhfq6ew0s" path="res://assets/NPC 08_walk (32x48).png" id="2_5iu3l"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o1dov"]
-size = Vector2(32, 32)
+size = Vector2(28, 9)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_15e6j"]
 atlas = ExtResource("2_5iu3l")
@@ -247,6 +247,7 @@ collision_mask = 2
 script = ExtResource("1_qhqgy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 11.5)
 shape = SubResource("RectangleShape2D_o1dov")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
